@@ -13,8 +13,6 @@
 
 適用 Claude Code、Codex、Gemini CLI 等能讀 `SKILL.md` 並執行指令的 Agent。內容由 AI 依 `references/content-rules.md` 出題，排版交給 `scripts/` 的 Node 腳本，所以每次做出來的版面都一樣。
 
-國文版：[chinese-prep-pack](https://github.com/chuoneone/chinese-prep-pack)
-
 ## 安裝
 
 1. 把整個資料夾放進 Agent 的 skills 資料夾（Claude Code：`~/.claude/skills/english-prep-pack`）。
