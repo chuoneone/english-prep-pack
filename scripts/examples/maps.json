@@ -1,0 +1,62 @@
+{
+ "maps": [
+  {
+   "id": "ee",
+   "fileName": "字族_ee",
+   "title": "英文字族：-ee",
+   "center": "-ee",
+   "sound": "tree 樹",
+   "tip": "後面都是 [ee]，只換前面的字母，就變成新的字。",
+   "words": [
+    {
+     "word": "tr[ee]",
+     "zh": "樹",
+     "sentence": "The [tree] is tall.",
+     "sentenceZh": "這棵樹很高。"
+    },
+    {
+     "word": "b[ee]",
+     "zh": "蜜蜂",
+     "sentence": "The [bee] is on the flower.",
+     "sentenceZh": "蜜蜂在花上。"
+    },
+    {
+     "word": "s[ee]",
+     "zh": "看見",
+     "sentence": "I can [see] a bird.",
+     "sentenceZh": "我看見一隻鳥。"
+    },
+    {
+     "word": "thr[ee]",
+     "zh": "三",
+     "sentence": "I have [three] apples.",
+     "sentenceZh": "我有三顆蘋果。"
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "fileName": "易混字_chicken kitchen",
+   "title": "容易看錯的字：chicken、kitchen",
+   "center": "看開頭",
+   "sound": "ch 還是 k",
+   "tip": "兩個字長得很像，[看第一個字母]：c 開頭是雞，k 開頭是廚房。",
+   "words": [
+    {
+     "word": "[ch]icken",
+     "zh": "雞",
+     "sentence": "The [chicken] is on the farm.",
+     "sentenceZh": "那隻雞在農場上。",
+     "note": "[ch] 開頭"
+    },
+    {
+     "word": "[k]itchen",
+     "zh": "廚房",
+     "sentence": "Mom is in the [kitchen].",
+     "sentenceZh": "媽媽在廚房裡。",
+     "note": "[k] 開頭"
+    }
+   ]
+  }
+ ]
+}

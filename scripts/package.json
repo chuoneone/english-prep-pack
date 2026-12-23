@@ -1,0 +1,10 @@
+{
+  "name": "english-prep-pack-scripts",
+  "private": true,
+  "type": "module",
+  "description": "英文備課包：單字教材、字族與易混字、文法學習單、課文漫畫的排版腳本",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "docx": "^9.0.0"
+  }
+}

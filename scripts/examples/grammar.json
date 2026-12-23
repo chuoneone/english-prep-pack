@@ -1,0 +1,250 @@
+{
+ "title": "範例 Unit 1",
+ "points": [
+  {
+   "title": "There is／There are 有……",
+   "fileName": "U1_文法1_There is與There are",
+   "when": "說「某個地方有什麼東西」。",
+   "patterns": [
+    {
+     "head": [
+      "有幾個？",
+      "開頭",
+      "東西",
+      "在哪裡"
+     ],
+     "rows": [
+      [
+       "一個",
+       "There *is*",
+       "*a* dog",
+       "in the park."
+      ],
+      [
+       "兩個以上",
+       "There *are*",
+       "*two* dog*s*",
+       "in the park."
+      ]
+     ]
+    }
+   ],
+   "remember": [
+    "一個用 *is*，兩個以上用 *are*。",
+    "兩個以上，東西後面要加 *s*；sandwich 要加 *es*。"
+   ],
+   "mistakes": [
+    {
+     "wrong": "There is two dogs.",
+     "right": "There *are* two dogs."
+    },
+    {
+     "wrong": "There are two dog.",
+     "right": "There are two dog*s*."
+    }
+   ],
+   "circle": {
+    "example": {
+     "en": "There { is / are } a ball in the box.",
+     "zh": "箱子裡有一顆球。",
+     "pics": [
+      [
+       "ball",
+       1
+      ]
+     ],
+     "a": "is"
+    },
+    "items": [
+     {
+      "en": "There { is / are } a dog under the tree.",
+      "zh": "樹下有一隻狗。",
+      "pics": [
+       [
+        "dog",
+        1
+       ]
+      ],
+      "a": "is"
+     },
+     {
+      "en": "There { is / are } three apples on the table.",
+      "zh": "桌上有三顆蘋果。",
+      "pics": [
+       [
+        "apple",
+        3
+       ]
+      ],
+      "a": "are"
+     },
+     {
+      "en": "There { is / are } two trees in the park.",
+      "zh": "公園裡有兩棵樹。",
+      "pics": [
+       [
+        "tree",
+        2
+       ]
+      ],
+      "a": "are"
+     },
+     {
+      "en": "There is a { basket / baskets } on the chair.",
+      "zh": "椅子上有一個籃子。",
+      "pics": [
+       [
+        "basket",
+        1
+       ]
+      ],
+      "a": "basket"
+     }
+    ]
+   },
+   "fill": {
+    "how": "一個寫 is，兩個以上寫 are。",
+    "example": {
+     "en": "There {are} two balls in the box.",
+     "zh": "箱子裡有兩顆球。",
+     "pics": [
+      [
+       "ball",
+       2
+      ]
+     ]
+    },
+    "items": [
+     {
+      "en": "There {is} a sandwich in the basket.",
+      "zh": "籃子裡有一個三明治。",
+      "pics": [
+       [
+        "sandwich",
+        1
+       ]
+      ]
+     },
+     {
+      "en": "There {are} four dogs in the park.",
+      "zh": "公園裡有四隻狗。",
+      "pics": [
+       [
+        "dog",
+        4
+       ]
+      ]
+     },
+     {
+      "en": "There {is} a bee on the flower.",
+      "zh": "花上有一隻蜜蜂。",
+      "pics": [
+       [
+        "bee",
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "order": {
+    "example": {
+     "words": [
+      "a ball",
+      "is",
+      "there",
+      "in the box"
+     ],
+     "a": "There is a ball in the box.",
+     "zh": "箱子裡有一顆球。",
+     "pics": [
+      [
+       "ball",
+       1
+      ]
+     ]
+    },
+    "items": [
+     {
+      "words": [
+       "is",
+       "an apple",
+       "there",
+       "on the table"
+      ],
+      "a": "There is an apple on the table.",
+      "zh": "桌上有一顆蘋果。",
+      "pics": [
+       [
+        "apple",
+        1
+       ]
+      ]
+     },
+     {
+      "words": [
+       "two bees",
+       "there",
+       "in the tree",
+       "are"
+      ],
+      "a": "There are two bees in the tree.",
+      "zh": "樹上有兩隻蜜蜂。",
+      "pics": [
+       [
+        "bee",
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   "write": {
+    "example": {
+     "zh": "箱子裡有兩顆球。",
+     "hints": [
+      "two balls",
+      "in the box"
+     ],
+     "a": "There are two balls in the box.",
+     "pics": [
+      [
+       "ball",
+       2
+      ]
+     ]
+    },
+    "items": [
+     {
+      "zh": "樹下有三隻狗。",
+      "hints": [
+       "three dogs",
+       "under the tree"
+      ],
+      "a": "There are three dogs under the tree.",
+      "pics": [
+       [
+        "dog",
+        3
+       ]
+      ]
+     },
+     {
+      "zh": "桌上有一個籃子。",
+      "hints": [
+       "a basket",
+       "on the table"
+      ],
+      "a": "There is a basket on the table.",
+      "pics": [
+       [
+        "basket",
+        1
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

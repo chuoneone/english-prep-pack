@@ -1,0 +1,72 @@
+{
+ "title": "範例 Unit 1",
+ "filePrefix": "U1",
+ "levels": true,
+ "example": {
+  "text": "ball",
+  "zh": "球",
+  "distractors": [
+   "book",
+   "pen"
+  ],
+  "sentence": "I can kick the [ball].",
+  "sentenceZh": "我會踢[球]。"
+ },
+ "groups": [
+  {
+   "name": "去野餐",
+   "words": [
+    {
+     "text": "apple",
+     "zh": "蘋果",
+     "sentence": "This [apple] is red.",
+     "sentenceZh": "這顆[蘋果]是紅色的。",
+     "wrong": "sunny"
+    },
+    {
+     "text": "sandwich",
+     "zh": "三明治",
+     "sentence": "I have a [sandwich] for lunch.",
+     "sentenceZh": "我午餐吃一個[三明治]。",
+     "wrong": "sunny"
+    },
+    {
+     "text": "juice",
+     "zh": "果汁",
+     "sentence": "The [juice] is in the cup.",
+     "sentenceZh": "[果汁]在杯子裡。",
+     "wrong": "dog"
+    },
+    {
+     "text": "basket",
+     "zh": "籃子",
+     "sentence": "The food is in the [basket].",
+     "sentenceZh": "食物在[籃子]裡。",
+     "wrong": "sunny"
+    },
+    {
+     "text": "dog",
+     "zh": "狗",
+     "sentence": "My [dog] can run fast.",
+     "sentenceZh": "我的[狗]跑得很快。",
+     "wrong": "basket"
+    },
+    {
+     "text": "sunny",
+     "zh": "晴朗的",
+     "sentence": "It is [sunny] today.",
+     "sentenceZh": "今天天氣[晴朗]。",
+     "wrong": "apple"
+    },
+    {
+     "text": "eat",
+     "zh": "吃",
+     "sentence": "We [ate] lunch in the park.",
+     "sentenceZh": "我們在公園[吃]了午餐。",
+     "wrong": "dog",
+     "show": "eat / ate"
+    }
+   ]
+  }
+ ]
+}

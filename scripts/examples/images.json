@@ -1,0 +1,64 @@
+{
+ "outDir": "img_ai",
+ "groups": [
+  {
+   "prefix": "v",
+   "style": "可愛的 3D 動畫電影風格，色彩鮮明柔和、高品質，畫面主題明確，國中學生一眼看得懂",
+   "cols": 3,
+   "rows": 2,
+   "square": true,
+   "cells": [
+    {
+     "name": "apple",
+     "desc": "一顆紅蘋果"
+    },
+    {
+     "name": "sandwich",
+     "desc": "盤子上的一個三明治"
+    },
+    {
+     "name": "juice",
+     "desc": "一杯柳橙汁"
+    },
+    {
+     "name": "basket",
+     "desc": "一個野餐籃"
+    },
+    {
+     "name": "dog",
+     "desc": "一隻咖啡色的小狗"
+    },
+    {
+     "name": "tree",
+     "desc": "一棵大樹"
+    }
+   ]
+  },
+  {
+   "prefix": "d",
+   "style": "溫暖明亮的兒童漫畫插圖，線條清楚、平塗上色，四格畫風和人物造型完全一致。固定人物：Amy 是 13 歲女孩，短黑髮、穿黃色上衣；Ben 是 13 歲男孩，棕色捲髮、穿藍色上衣",
+   "ratio": "4:3",
+   "cols": 2,
+   "rows": 2,
+   "square": false,
+   "cells": [
+    {
+     "name": "d01",
+     "desc": "晴朗的早晨，Amy 和 Ben 站在家門口，Amy 開心地提議出門"
+    },
+    {
+     "name": "d02",
+     "desc": "Ben 指向公園裡的一棵大樹"
+    },
+    {
+     "name": "d03",
+     "desc": "Amy 打開野餐籃，裡面有兩個三明治"
+    },
+    {
+     "name": "d04",
+     "desc": "Amy 坐在野餐墊上，後面有一隻小狗偷看三明治，Ben 驚訝地指著小狗"
+    }
+   ]
+  }
+ ]
+}

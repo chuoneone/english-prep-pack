@@ -1,0 +1,5 @@
+node_modules/
+out/
+*.html.tmp
+scripts/examples/img/*.png
+scripts/examples/img_ai/

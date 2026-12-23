@@ -1,0 +1,53 @@
+{
+ "title": "U1 Dialogue　A Picnic 野餐",
+ "fileName": "U1 Dialogue",
+ "perPage": 4,
+ "enSize": 18,
+ "panels": [
+  {
+   "image": "img/d01.svg",
+   "lines": [
+    {
+     "who": "Amy",
+     "en": "It's sunny today. Let's have a picnic!",
+     "zh": "今天天氣晴朗。我們去野餐吧！"
+    },
+    {
+     "who": "Ben",
+     "en": "Great idea!",
+     "zh": "好主意！"
+    }
+   ]
+  },
+  {
+   "image": "img/d02.svg",
+   "lines": [
+    {
+     "who": "Ben",
+     "en": "Look! There is a big tree over there.",
+     "zh": "你看！那邊有一棵大樹。"
+    }
+   ]
+  },
+  {
+   "image": "img/d03.svg",
+   "lines": [
+    {
+     "who": "Amy",
+     "en": "There are two sandwiches in the basket.",
+     "zh": "籃子裡有兩個三明治。"
+    }
+   ]
+  },
+  {
+   "image": "img/d04.svg",
+   "lines": [
+    {
+     "who": "Ben",
+     "en": "Oh, no! There is a dog behind you!",
+     "zh": "糟糕！你後面有一隻狗！"
+    }
+   ]
+  }
+ ]
+}
